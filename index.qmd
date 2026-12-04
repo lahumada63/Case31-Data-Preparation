@@ -704,6 +704,6 @@ Replace the placeholder with the full public URL of your report. The link must b
 
 **Published report:**
 
-- [View my GitHub Pages report](https://github.com/lahumada63/Case31-Data-Preparation.git)
+- [View my GitHub Pages report](https://lahumada63.github.io/Case31-Data-Preparation/)
 
 - [GithUb Repo for Case 31](https://github.com/lahumada63/Case31-Data-Preparation)
